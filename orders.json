@@ -1,0 +1,69 @@
+[{
+  "_id": {
+    "$oid": "6890d6b2cca2d51f28e35983"
+  },
+  "order_id": "O1001",
+  "customer_id": "C1001",
+  "order_date": "2025-08-04",
+  "products": [
+    {
+      "product_id": "P1001",
+      "name": "Wireless Mouse",
+      "quantity": 2,
+      "price": 599
+    },
+    {
+      "product_id": "P1002",
+      "name": "Bluetooth Speaker",
+      "quantity": 1,
+      "price": 1299
+    }
+  ],
+  "total_amount": 2497
+},
+{
+  "_id": {
+    "$oid": "6890d70dcca2d51f28e35985"
+  },
+  "order_id": "O1002",
+  "customer_id": "C1002",
+  "order_date": "2025-08-03",
+  "products": [
+    {
+      "product_id": "P1003",
+      "name": "Running Shoes",
+      "quantity": 1,
+      "price": 2999
+    },
+    {
+      "product_id": "P1002",
+      "name": "Bluetooth Speaker",
+      "quantity": 1,
+      "price": 1299
+    }
+  ],
+  "total_amount": 4298
+},
+{
+  "_id": {
+    "$oid": "6890d756cca2d51f28e35987"
+  },
+  "order_id": "O1003",
+  "customer_id": "C1003",
+  "order_date": "2025-08-02",
+  "products": [
+    {
+      "product_id": "P1001",
+      "name": "Wireless Mouse",
+      "quantity": 1,
+      "price": 599
+    },
+    {
+      "product_id": "P1003",
+      "name": "Running Shoes",
+      "quantity": 1,
+      "price": 2999
+    }
+  ],
+  "total_amount": 3598
+}]

@@ -1,0 +1,45 @@
+[{
+  "_id": {
+    "$oid": "6890d36ccca2d51f28e35975"
+  },
+  "product_id": "P1001",
+  "name": "Wireless Mouse",
+  "category": "Electronics",
+  "price": 599,
+  "stock": 120,
+  "specifications": {
+    "brand": "Logitech",
+    "connectivity": "Wireless",
+    "battery_life": "12 months"
+  }
+},
+{
+  "_id": {
+    "$oid": "6890d3e0cca2d51f28e35977"
+  },
+  "product_id": "P1002",
+  "name": "Bluetooth Speaker",
+  "category": "Electronics",
+  "price": 1299,
+  "stock": 75,
+  "specifications": {
+    "brand": "JBL",
+    "battery_life": "10 hours",
+    "water_resistant": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6890d42acca2d51f28e35979"
+  },
+  "product_id": "P1003",
+  "name": "Running Shoes",
+  "category": "Footwear",
+  "price": 2999,
+  "stock": 60,
+  "specifications": {
+    "brand": "Nike",
+    "size_range": "6-11",
+    "material": "Mesh"
+  }
+}]
